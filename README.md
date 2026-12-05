@@ -9,7 +9,7 @@ Claude Code と Codex で共用できるユーザースキル集。各スキル�
 | [code-comment-edit](code-comment-edit/SKILL.md) | ソースコード中のコメントの書式と記述内容の規約 |
 | [document-markdown-edit](document-markdown-edit/SKILL.md) | Markdown ドキュメントの書式、ファイル分割方針、文章の規約 |
 | [ja-techdoc-format](ja-techdoc-format/SKILL.md) | 日本語の技術文書の文体、語り手、見出し、図表の導入、参照、補足ブロックの規約 |
-| [ja-writing](ja-writing/SKILL.md) | 日本語の用語選択の規約。分かりにくい訳語への言い換え、擬人化した語、自作の総称を避ける |
+| [ja-writing](ja-writing/SKILL.md) | 日本語の用語選択と、文を意図どおりに読めるか確認するための規約 |
 
 ## リポジトリ構成
 
